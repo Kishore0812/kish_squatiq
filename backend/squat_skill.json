@@ -1,0 +1,93 @@
+{
+  "skill_name": "SquatIQ Reference Assessment",
+  "version": "0.1.0",
+  "description": "Document-grounded assessment of barbell squats from side-view video.",
+  "rules": [
+    {
+      "id": "SQUAT_DEPTH",
+      "name": "Squat depth",
+      "source_pages": [2, 15],
+      "source_section": "Squat depth and bottom position",
+      "standard": "The hip crease must descend below the top of the patella.",
+      "side_view_assessability": "conditional",
+      "required_evidence": [
+        "Visible hip crease",
+        "Visible top of patella",
+        "Bottom position"
+      ],
+      "automated_assessment": false,
+      "feedback": "Use a clear side-view recording showing the hip crease and knee at the bottom of the squat."
+    },
+    {
+      "id": "BAR_MIDFOOT",
+      "name": "Barbell alignment",
+      "source_pages": [8, 9, 10, 11],
+      "source_section": "Barbell position and balance",
+      "standard": "The barbell should remain balanced over the midfoot.",
+      "side_view_assessability": "conditional",
+      "required_evidence": [
+        "Visible barbell",
+        "Visible foot",
+        "Reliable barbell tracking"
+      ],
+      "automated_assessment": false,
+      "feedback": "Record from a stable side view with the barbell and entire foot visible."
+    },
+    {
+      "id": "BACK_ANGLE",
+      "name": "Back angle",
+      "source_pages": [9, 10, 11, 22],
+      "source_section": "Back angle and torso position",
+      "standard": "Maintain the back position described in the reference throughout the squat.",
+      "side_view_assessability": "partial",
+      "required_evidence": [
+        "Visible shoulder",
+        "Visible hip",
+        "Reliable torso landmarks"
+      ],
+      "automated_assessment": false,
+      "feedback": "Review torso movement throughout the repetition, particularly during the ascent."
+    },
+    {
+      "id": "HIP_DRIVE",
+      "name": "Hip drive",
+      "source_pages": [22, 23, 32],
+      "source_section": "Hip drive during ascent",
+      "standard": "Use the hip drive movement described in the reference.",
+      "side_view_assessability": "partial",
+      "required_evidence": [
+        "Visible hip",
+        "Visible shoulder",
+        "Complete ascent"
+      ],
+      "automated_assessment": false,
+      "feedback": "Review the ascent for the hip and torso movement described in the reference."
+    },
+    {
+      "id": "KNEE_TRACKING",
+      "name": "Knee tracking",
+      "source_pages": [14, 32],
+      "source_section": "Knee position and tracking",
+      "standard": "Knees should track in the direction described in the reference.",
+      "side_view_assessability": "not_reliable",
+      "required_evidence": [
+        "Front or angled view"
+      ],
+      "automated_assessment": false,
+      "feedback": "Use an additional front or angled recording to evaluate knee tracking."
+    },
+    {
+      "id": "STANCE",
+      "name": "Stance width and toe angle",
+      "source_pages": [14, 19],
+      "source_section": "Squat stance",
+      "standard": "Use the stance width and toe orientation described in the reference.",
+      "side_view_assessability": "not_reliable",
+      "required_evidence": [
+        "Front or overhead view"
+      ],
+      "automated_assessment": false,
+      "feedback": "Use a front-view recording to assess stance width and toe orientation."
+    }
+  ]
+}
